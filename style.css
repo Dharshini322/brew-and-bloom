@@ -1,0 +1,138 @@
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(35,25,18,0.65),
+            rgba(35,25,18,0.15)
+        ),
+        url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}```css
+/* PREMIUM CONTACT SECTION */
+
+.contact {
+    text-align: center;
+    padding: 110px 8%;
+    background: #faf7f0;
+}
+
+.contact .tagline {
+    color: #a27654;
+}
+
+.contact h2 {
+    font-size: 48px;
+    line-height: 1.3;
+}
+
+.contact-description {
+    color: #786b60;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto 45px;
+}
+
+.contact-details h3 {
+    font-family: 'Playfair Display', serif;
+    color: #754b32;
+    margin-bottom: 12px;
+}
+
+.contact-details p {
+    color: #786b60;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #34271f;
+    color: #e9ded2;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #d0bca9;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .contact h2 {
+        font-size: 35px;
+    }
+
+    .contact-details {
+        grid-template-columns: 1fr;
+    }
+}
+``````css
+/* MOBILE RESPONSIVE FIX */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .menu-items {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .menu-card {
+        width: 100%;
+    }
+
+    .menu-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .contact-details {
+        grid-template-columns: 1fr;
+    }
+}
+```
